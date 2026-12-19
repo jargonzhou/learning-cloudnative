@@ -138,7 +138,7 @@ application: Netty
 * Demultiplexer: Selector, `io.netty.channel.epoll.Native#newEpollCreate`
 * Event Handler: ChannelHandler
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/ReactorPattern_-_UML_2_Sequence_Diagram.svg/771px-ReactorPattern_-_UML_2_Sequence_Diagram.svg.png" width="800"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/ReactorPattern_-_UML_2_Sequence_Diagram.svg" width="800"/>
 
 * Doug Lea. **Scalable IO in Java**. [link](http://gee.cs.oswego.edu/dl/cpjslides/nio.pdf), [link](https://cdn.jsdelivr.net/gh/fuxyzz/cdn/files/nio.pdf)
 
